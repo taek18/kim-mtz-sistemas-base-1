@@ -1,6 +1,6 @@
 # PipeSpec — Analizador Léxico
 
-**PipeSpec** es un Lenguaje Específico de Dominio (DSL) para describir pipelines de CI/CD (etapas, imágenes, dependencias y condiciones de ejecución). Este repositorio contiene su analizador léxico —con control de indentación estilo Python y reporte de errores con línea y columna— junto con el parser, el AST y el validador que lo consumen, implementados en **Go**.
+**PipeSpec** es un Lenguaje Específico de Dominio (DSL) para describir pipelines de CI/CD (etapas, imágenes, dependencias y condiciones de ejecución). Este repositorio contiene su analizador léxico, con control de indentación estilo Python y reporte de errores con línea y columna, junto con el parser, el AST y el validador que lo consumen, implementados en **Go**.
 
 ---
 
